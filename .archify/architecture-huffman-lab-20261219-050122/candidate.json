@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Huffman Coding Lab — Architecture & Evolution Plan",
+    "locale": "en",
+    "output": ".archify/architecture-huffman-lab-20261219-050122/huffman-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "layout": { "mode": "auto" },
+  "components": [
+    { "id": "learner", "type": "external", "label": "Learner", "sublabel": "Text and actions" },
+    { "id": "ui", "type": "frontend", "label": "Swing UI · HuffmanApp", "sublabel": "Input, table, bitstream, report" },
+    { "id": "codec", "type": "backend", "label": "HuffmanCodec", "sublabel": "Unicode counts, tree, encode/decode, cost" },
+    { "id": "tests", "type": "backend", "label": "HuffmanCodecTest", "sublabel": "Standalone regression tests" },
+    { "id": "launchers", "type": "external", "label": "run.bat / run.sh", "sublabel": "Compile and start the app" },
+    { "id": "jdk", "type": "external", "label": "Java 17+ / Swing", "sublabel": "Desktop runtime; no third-party libraries" }
+  ],
+  "connections": [
+    { "id": "user-actions", "from": "learner", "to": "ui", "label": "Enter text / click action", "variant": "emphasis" },
+    { "id": "ui-to-codec", "from": "ui", "to": "codec", "label": "Build table, encode or decode", "variant": "emphasis" },
+    { "id": "codec-to-ui", "from": "codec", "to": "ui", "label": "Codes, results and CostReport" },
+    { "id": "test-codec", "from": "tests", "to": "codec", "label": "Assert deterministic and edge-case behavior" },
+    { "id": "launch-ui", "from": "launchers", "to": "ui", "label": "javac, then java HuffmanApp" },
+    { "id": "ui-runtime", "from": "ui", "to": "jdk", "label": "Swing widgets and event thread" }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Current behavior",
+      "items": [
+        "The codec counts Unicode code points and resolves ties deterministically.",
+        "Encode writes a textual 0/1 bitstream; Decode rejects invalid or incomplete paths.",
+        "CostReport compares payload bits with an 8-bit-per-code-point baseline."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Important current limit",
+      "items": [
+        "This is a teaching app, not a packed-file compressor.",
+        "The cost excludes the code table/header and byte padding.",
+        "UI actions perform codec work on Swing's event thread."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Proposed evolution — not implemented yet",
+      "items": [
+        "Keep UI and codec separate; add a versioned archive reader/writer with packed bits if file compression is required.",
+        "Move large jobs to SwingWorker and add archive round-trip/error tests.",
+        "Adopt a standard Java build layout and stop tracking generated .class files."
+      ]
+    }
+  ]
+}

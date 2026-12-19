@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "959b21f8-84b3-4d5e-ae2e-9414f307d1cb",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\candidate.json",
+  "output": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\huffman-architecture.html",
+  "specification": {
+    "sha256": "3ba78018b95e5187a4e60fd505e75bc5f6442802902231916502bb25edfb3868",
+    "bytes": 2821
+  },
+  "artifact": {
+    "sha256": "d178368c0f6854a8422a376a036dd2365b04bb5410160f7c86533423afd0193d",
+    "bytes": 1209370
+  }
+}

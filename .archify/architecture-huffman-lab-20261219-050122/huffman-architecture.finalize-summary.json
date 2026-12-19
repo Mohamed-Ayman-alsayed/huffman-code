@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\candidate.json",
+    "sha256": "3ba78018b95e5187a4e60fd505e75bc5f6442802902231916502bb25edfb3868",
+    "bytes": 2821
+  },
+  "artifact": {
+    "path": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\huffman-architecture.html",
+    "sha256": "d178368c0f6854a8422a376a036dd2365b04bb5410160f7c86533423afd0193d",
+    "bytes": 1209370
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\huffman-architecture.finalize.json",
+    "summaryReceipt": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\huffman-architecture.finalize-summary.json",
+    "browserCheckReceipt": "D:\\college\\sem-7\\DATA COMPRESSION\\work\\.archify\\architecture-huffman-lab-20261219-050122\\huffman-architecture.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T03:02:28.262Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3099,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
